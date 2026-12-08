@@ -17,7 +17,7 @@ const STORES = {
     nykaa:   { key:'nykaa',   name:'Nykaa',   short:'Nykaa',   icon:'🛍️' },
 
 }
-const STORE_KEYS = ['all','amazon','myntra','flipkart','blinkit','ajio','meesho','firstcry','nykaa']
+const STORE_KEYS = ['all','amazon','myntra','flipkart','igp','ajio','meesho','firstcry','nykaa']
 
 /* ── Primary quick-filters (Row 2) ───────────────────── */
 export const PRIMARY_FILTERS = [
