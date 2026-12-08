@@ -9,7 +9,7 @@ const STORES = {
   amazon:   { key:'amazon',   name:'Amazon',   short:'Amazon',   icon:'📦' },
   myntra:   { key:'myntra',   name:'Myntra',   short:'Myntra',   icon:'👗' },
   flipkart: { key:'flipkart', name:'Flipkart', short:'Flipkart', icon:'🛒' },
-    blinkit: { key:'blinkit', name:'Blinkit', short:'Blinkit', icon:'🛒' },
+    igp: { key:'igp', name:'IGP Personalised Gifts', short:'IGP', icon:'🛒' },
 
   ajio:     { key:'ajio',     name:'AJIO',     short:'AJIO',     icon:'✨' },
   meesho:   { key:'meesho',   name:'Meesho',   short:'Meesho',   icon:'🛍️' },

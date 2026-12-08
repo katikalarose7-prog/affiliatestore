@@ -72,7 +72,7 @@ const productSchema = new mongoose.Schema({
   featured:      { type: Boolean, default: false },
   store: {
   type: String,
-  enum: ['all','amazon','myntra','flipkart','blinkit','ajio','meesho','firstcry','nykaa'],
+  enum: ['all','amazon','myntra','flipkart','igp','ajio','meesho','firstcry','nykaa'],
   default: 'all', index: true,
 },
 

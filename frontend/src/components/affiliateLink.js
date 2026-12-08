@@ -45,7 +45,7 @@ const MERCHANT_HOSTS = [
   "ajio.com",
   "firstcry.com",
   "meesho.com",
-  "blinkit.com"
+  "igp.com"
 ];
 
 // Common affiliate network redirect domains. Trusted as already
@@ -80,7 +80,7 @@ const PLATFORM_NAMES = {
   "ajio.com": "Ajio",
   "firstcry.com": "FirstCry",
   "meesho.com": "Meesho",
-  "blinkit.com":"Blinkit"
+  "igp.com":"IGP"
 };
 
 // Shortener/network-only domains that can't tell you the merchant on

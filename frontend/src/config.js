@@ -24,7 +24,7 @@ export const STORES = {
   amazon:   { key: 'amazon',   name: 'Amazon',     icon: '📦' },
   myntra:   { key: 'myntra',   name: 'Myntra',     icon: '👗' },
   flipkart: { key: 'flipkart', name: 'Flipkart',   icon: '🛍️' },
-    blinkit: { key: 'blinkit', name: 'Blinkit',   icon: '🛒' },
+    igp: { key: 'igp', name: 'IGP Personalised Gifts',   icon: '🛒' },
 
   ajio:     { key: 'ajio',     name: 'AJIO',       icon: '✨' },
   meesho:   { key: 'meesho',   name: 'Meesho',     icon: '🛍️' },

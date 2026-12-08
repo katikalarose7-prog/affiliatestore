@@ -21,7 +21,7 @@ const STORE_COLORS = {
   amazon:   { bg:'#fff7ed', color:'#c2410c', icon:'📦' },
   myntra:   { bg:'#fff1f2', color:'#be123c', icon:'👗' },
   flipkart: { bg:'#eff6ff', color:'#1d4ed8', icon:'🛍️' },
-    blinkit: { bg:'#eff6ff', color:'#facc15', icon:'🛒' },
+    igp: { bg:'#eff6ff', color:'#fa1524', icon:'🛒' },
 
   ajio:     { bg:'#faf5ff', color:'#7e22ce', icon:'✨' },
   meesho:   { bg:'#fdf2f8', color:'#be185d', icon:'🛍️' },

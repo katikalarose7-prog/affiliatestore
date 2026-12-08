@@ -38,7 +38,7 @@ function buildPrompt(product) {
 Write ORIGINAL content for the product below.
 
 IMPORTANT RULES:
-• Do NOT copy or rewrite Amazon, Flipkart, Myntra, Ajio, or manufacturer descriptions.
+• Do NOT copy or rewrite Amazon, Flipkart, IGP, Myntra, Ajio, or manufacturer descriptions.
 • Write in natural human language.
 • Do NOT claim personal ownership or testing.
 • Do NOT make false claims or exaggerated promises.

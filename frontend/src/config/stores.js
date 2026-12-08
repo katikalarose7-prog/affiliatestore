@@ -64,14 +64,14 @@ export const STORES = {
       'Appliances','Beauty','Grocery','Sports','Toys','Books','Automotive',
     ],
   },
-  blinkit: {
-  key:        'blinkit',
-  name:       'Blinkit',
-  short:      'Blinkit',
+  igp: {
+  key:        'igp',
+  name:       'IGP Personalised Gifts',
+  short:      'IGP',
   icon:       '⚡',
   color:      '#facc15',
   bgColor:    '#fefce8',
-  badgeClass: 'badge-blinkit',
+  badgeClass: 'badge-igp',
   count:      null,
   categories: [
     'Fruits & Vegetables',
